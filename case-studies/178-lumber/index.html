@@ -129,20 +129,24 @@
     <h2 style="font-size:clamp(1.5rem,4vw,2.1rem);margin-top:10px">Thousands of items, found in a few keystrokes.</h2>
   </div></div>
   <div class="wrap" style="margin-bottom:12px">
-    <!-- POS PHOTO SLOT: two official Clover Station Duo product photos from clover.com stand in here
-         (Clover and Invoiss may be named on this page; nothing else from a vendor).
+    <!-- POS PHOTO SLOT: the main image is a generated stand-in Faraz asked for (Gemini, written prompt only;
+         prompts and originals in the case-study folder _work/gemini-178/). The second is the official Clover
+         Station Duo product photo from clover.com. Clover and Invoiss may be named on this page; nothing else from a vendor.
          When real photos from the 178 counter exist (no customer data on screen, no customer or staff faces):
-         save them as WebP in /case-studies/178-lumber/img/ (large plus -sm), swap the src, srcset, width, height and alt
-         on each <img> below, rewrite each figcaption for the store photo, and delete the clover-station-duo-*.webp files.
+         save them as WebP in /case-studies/178-lumber/img/ (a 16:9 large and -sm, plus a 4:5 for phones), swap the
+         <source> and <img> below, rewrite the figcaption for the store photo, and delete counter-station-duo*.webp.
          Keep the .action grid: .wide spans 4 columns, .w3 spans 2. -->
     <div class="action" style="margin-top:0">
-      <figure class="ph wide rv" style="background:#fff">
-        <img src="/case-studies/178-lumber/img/clover-station-duo-product-sm.webp" srcset="/case-studies/178-lumber/img/clover-station-duo-product-sm.webp 800w, /case-studies/178-lumber/img/clover-station-duo-product.webp 1600w" sizes="(min-width: 760px) 720px, 100vw" width="1600" height="1067" loading="lazy" alt="Product photo of the Clover Station Duo: a merchant touchscreen on a cash drawer, a receipt printer, and a small customer-facing screen with a card reader." style="object-fit:contain;object-position:50% 0">
-        <figcaption>Clover Station Duo, the touchscreen at the 178 counter</figcaption>
+      <figure class="ph wide ph--45 rv">
+        <picture>
+          <source media="(max-width: 759px)" srcset="/case-studies/178-lumber/img/counter-station-duo-4x5.webp" width="800" height="1000">
+          <img src="/case-studies/178-lumber/img/counter-station-duo-sm.webp" srcset="/case-studies/178-lumber/img/counter-station-duo-sm.webp 900w, /case-studies/178-lumber/img/counter-station-duo.webp 1600w" sizes="(min-width: 760px) 720px, 100vw" width="1600" height="900" loading="lazy" alt="A white Clover Station Duo on a wooden counter in a building-supply store: the merchant touchscreen on its base, a receipt printer, and a small customer screen, with shelves of fasteners, tools and lumber behind.">
+        </picture>
+        <figcaption>Clover Station Duo at the counter.</figcaption>
       </figure>
-      <figure class="ph w3 rv">
-        <img src="/case-studies/178-lumber/img/clover-station-duo-counter-sm.webp" srcset="/case-studies/178-lumber/img/clover-station-duo-counter-sm.webp 600w, /case-studies/178-lumber/img/clover-station-duo-counter.webp 1200w" sizes="(min-width: 760px) 360px, 100vw" width="1200" height="1500" loading="lazy" alt="Product photo of a Clover Station Duo in use at a shop counter: a customer signs on the customer-facing screen.">
-        <figcaption>Clover Station Duo: the customer screen at checkout</figcaption>
+      <figure class="ph w3 ph--product rv" style="background:#fff">
+        <img src="/case-studies/178-lumber/img/clover-station-duo-product-sm.webp" srcset="/case-studies/178-lumber/img/clover-station-duo-product-sm.webp 800w, /case-studies/178-lumber/img/clover-station-duo-product.webp 1600w" sizes="(min-width: 760px) 360px, 100vw" width="1600" height="1067" loading="lazy" alt="Product photo of the Clover Station Duo: a merchant touchscreen on its base, a receipt printer, and a small customer-facing screen with a card reader." style="object-fit:contain;object-position:50% 30%">
+        <figcaption>Clover Station Duo</figcaption>
       </figure>
     </div>
   </div>
@@ -347,7 +351,7 @@
     </div>
     <div class="footer-legal">
       <p>© 2026 Hillside Payments LLC. Queens, New York.</p>
-      <p>Store photos from 178 Lumber Supply. Counter photos from Clover. Account screens are Invoiss samples.</p>
+      <p>Store photos from 178 Lumber Supply. Product photo from Clover. Account screens are Invoiss samples.</p>
     </div>
   </div>
 </footer>

@@ -562,3 +562,5 @@ p:last-child { margin-bottom: 0; }
 .shot figcaption { padding: 12px 2px 16px; color: var(--white); font-weight: 700; font-size: 0.92rem; }
 @media (min-width: 760px) { .shots { grid-template-columns: 1fr 1fr; } .shot--wide { grid-column: 1 / -1; } }
 @media (min-width: 960px) { .shots { grid-template-columns: 0.9fr 0.9fr 1.6fr; } .shot--wide { grid-column: auto; } }
+.ph picture { display: block; width: 100%; height: 100%; }
+@media (max-width: 759px) { .action .wide.ph--45 { aspect-ratio: 4 / 5; } .action .w3.ph--product { aspect-ratio: 3 / 2; } }
