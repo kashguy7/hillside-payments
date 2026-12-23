@@ -79,7 +79,9 @@ Contrast checked: white on green 6.9:1, ink on paper 14.1:1, green on paper 6.3:
   - Never make a whole section look like a credit card.
 - **Photos:** `.ph`, 20 px radius, `object-fit: cover`, caption as a dark pill bottom-left (`figcaption`). WebP, a large and a `-sm` size, `srcset` and `sizes`, `loading="lazy"` below the hero, metadata stripped.
 - **Photo rules:** real photos only, no stock and no AI images. No close, recognizable customer faces: crop, or blur softly. Staff seen from behind are fine. No readable receipts, invoices, customer names or account screens. If a photo is missing, use `.photo-slot` with an HTML comment saying what goes there.
-- **Product photos:** a manufacturer's official product photo (never stock, AI or reseller images) may stand in only when the store's own photo of that equipment is missing and Faraz has approved it for that slot. Its caption must say "Product photo" and that store photos are coming, the product name may appear only in that caption and alt text, and it is replaced as soon as real store photos arrive.
+- **Product photos:** a manufacturer's official product photo (never stock or reseller images) may stand in only when the store's own photo of that equipment is missing and Faraz has approved it for that slot. Caption it plainly with the product name ("Clover Station Duo, the touchscreen at the 178 counter"), say where it came from in the footer photo line, and replace it when real store photos exist.
+- **Generated stand-ins:** the one exception to "real photos only". A generated image is allowed only when Faraz asks for one, and it is replaced when real photos exist.
+- **Product screens:** a software vendor's own published sample screens (demo data only, never a real merchant's account) may illustrate a feature, framed with `.shot` inside `.shots`, captioned in five to eight words.
 
 ## The case-study page pattern
 
@@ -91,23 +93,26 @@ Copy `/case-studies/hollis-farmers-market/index.html` (photo-led grocery) or `/c
 4. The store: what it sells (`.pills`) and a photo grid (`.store-grid`, or `.store-grid.three`).
 5. What we did: the screen with numbered pins (`.screen-grid`) or a numbered work list (`.worklist`), then action photos or a `.strip` of aisle photos.
 6. What the owners get: six to nine `.card`s.
-7. Savings (`.section--green.save`): Before and Now bars (`.bars`, set `--now` to the ratio) with **no axis and no numbers on the bars**, only the gap labelled in dollars; the percentage line; the "Your number depends on your statement" panel (`.yours`) with the statement button; then dollars only (`.tbl` and/or `.totals`); then "How we worked this out" and "What this does not include" (`.notes`).
-8. Timeline (`.tl`): dated steps; `.done` for the last finished one, `.open` (dashed) for steps still open.
+7. Savings (`.section--green.save`): Before and Now bars (`.bars`, set `--now` to the ratio) with **no axis and no numbers on the bars**, only the gap labelled in dollars; the percentage line; the "Your number depends on your statement" panel (`.yours`) with the statement button; then dollars only (`.tbl` and/or `.totals`); then at most one short source line (`.save-src`), for example "Worked out from the store's own card statements." No caveat boxes.
+8. Timeline (`.tl`): undated steps ("Step 1", or "Week 1" when pacing matters) with `.when`; `.done` on the last one.
 9. Call to action (`.cta-box`): "What would you save?", the statement button (mailto with a prefilled subject naming the case study), and the two contact panels.
 10. Footer, with one line on where the photos came from.
 
 ## Numbers and money
 
-- **No fee rates on any page.** No percentages of sales, no per-sale cents, no processor markups, no vendor prices. Show dollars saved, labelled with the condition they depend on, and say plainly when they are estimates and what they leave out.
+- **No fee rates on any page.** No percentages of sales, no per-sale cents, no processor markups, no vendor prices. Show dollars saved, labelled with the condition they depend on ("at $100,000 a month in card sales"), with "about" in front of rounded numbers.
 - Percent-lower lines ("About 15% lower card fees") are fine; rates are not.
 - Never present an estimate as money already saved.
 
 ## Tone of voice
 
 - Plain words, short sentences. Write for a store owner reading on a phone with Faraz standing next to them.
-- Say what happened and what it means at the counter: "Cashiers tap pictures. They do not memorize codes."
+- Say what happened and what it means at the counter: "Cashiers tap pictures, not codes."
 - Numbers over adjectives. No "seamless", "cutting-edge", "best-in-class", no exclamation marks.
 - **No em dashes in copy.** Use a colon, a comma or a new sentence.
-- Name no vendors: no POS, accounts-system, processor or hardware brands, and no card-brand logos. Say "the POS", "the checkout system", "card processing", "an online accounts system".
+- Name no vendors: no POS, accounts-system, processor or hardware brands, and no card-brand logos. Say "the POS", "the checkout system", "card processing". The one exception is the 178 Lumber page, where Faraz approved naming Clover and Invoiss.
+- **Evergreen copy.** The site should read as current and accurate a year from now: no calendar dates or years in visible copy (the footer copyright is the only exception), and no temporary states ("now open", "coming soon", "still being retired"). Write in a settled past or present tense.
+- **No caveat boxes or footnotes.** If a number needs grounding, one short line is the limit. Labels such as "at $100,000 a month in card sales" are not caveats; keep them.
+- **Cut words before adding them.** One idea per card, one short sentence where one will do. Let the big numbers and photos carry the page.
 - Only claim what is true and checked. No quotes, testimonials, awards or merchant counts unless they are real and approved.
 - Contact is always `hello@hillsidepay.com` and "Call or text 929-265-8811" (`tel:+19292658811`).

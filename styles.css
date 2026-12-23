@@ -534,10 +534,7 @@ p:last-child { margin-bottom: 0; }
 .totals .sig b { display: block; font-size: clamp(1.7rem, 5vw, 2.3rem); font-weight: 700; line-height: 1; color: var(--green); font-variant-numeric: tabular-nums; letter-spacing: 0.01em; }
 .totals .sig span { display: block; margin-top: 6px; font-size: 0.92rem; color: var(--muted); }
 
-.notes { display: grid; gap: 12px; margin-top: var(--s5); }
-@media (min-width: 760px) { .notes { grid-template-columns: 1.3fr 1fr; } }
-.note { border: 1px solid var(--on-green-line); border-radius: var(--r-card); padding: 20px 22px; font-size: 0.96rem; color: rgba(255, 255, 255, 0.92); }
-.note h3 { font-size: 1rem; margin-bottom: 8px; }
+.save-src { margin: var(--s4) 0 0; font-size: 0.92rem; color: rgba(255, 255, 255, 0.8); }
 
 /* ---------- 10. Motion ---------- */
 /* Fade-in on scroll. Off for reduced motion, and off with ?static in the URL. */
@@ -552,3 +549,16 @@ p:last-child { margin-bottom: 0; }
 }
 
 @media (max-width: 520px) { html { font-size: 16px; } }
+
+/* House-account flow and product screens (178 Lumber) */
+.flow { list-style: none; margin: 0 0 var(--s5); padding: 0; display: grid; gap: var(--s3); counter-reset: none; }
+.flow li { display: flex; align-items: center; gap: 12px; padding: 14px 18px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r); font-weight: 700; color: var(--ink); }
+.flow b { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: var(--r-sm); background: var(--green); color: var(--white); font-size: 0.95rem; }
+@media (min-width: 760px) { .flow { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 980px) { .cards--4 { grid-template-columns: repeat(4, 1fr); } }
+.shots { display: grid; gap: var(--s3); margin-top: var(--s5); align-items: start; }
+.shot { margin: 0; padding: 18px 18px 0; background: var(--ink); border-radius: var(--r-card); overflow: hidden; }
+.shot img { display: block; width: 100%; height: auto; border-radius: var(--r) var(--r) 0 0; }
+.shot figcaption { padding: 12px 2px 16px; color: var(--white); font-weight: 700; font-size: 0.92rem; }
+@media (min-width: 760px) { .shots { grid-template-columns: 1fr 1fr; } .shot--wide { grid-column: 1 / -1; } }
+@media (min-width: 960px) { .shots { grid-template-columns: 0.9fr 0.9fr 1.6fr; } .shot--wide { grid-column: auto; } }
