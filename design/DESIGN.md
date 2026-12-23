@@ -93,14 +93,19 @@ Copy `/case-studies/hollis-farmers-market/index.html` (photo-led grocery) or `/c
 4. The store: what it sells (`.pills`) and a photo grid (`.store-grid`, or `.store-grid.three`).
 5. What we did: the screen with numbered pins (`.screen-grid`) or a numbered work list (`.worklist`), then action photos or a `.strip` of aisle photos.
 6. What the owners get: six to nine `.card`s.
-7. Savings (`.section--green.save`): Before and Now bars (`.bars`, set `--now` to the ratio) with **no axis and no numbers on the bars**, only the gap labelled in dollars; the percentage line; the "Your number depends on your statement" panel (`.yours`) with the statement button; then dollars only (`.tbl` and/or `.totals`); then at most one short source line (`.save-src`), for example "Worked out from the store's own card statements." No caveat boxes.
+7. Savings (`.section--green.save`), the same on every case study, in this order:
+   - Three tiles (`.totals.year`): **saved a year** first (`.sig--key`, with the per-month figure as its `small`), then **percent lower** on card fees ("About 15%", with "Almost two months free a year" or the software line as its `small`), then **over three years** (with "$X × 3" as its `small`).
+   - Before and Now bars (`.bars`, set `--now` to the ratio) labelled in **dollars a year**, with **no axis and no numbers on the bars**; next to them the "Your number depends on your statement" panel (`.yours`) with the statement button.
+   - A table (`.tbl`) with columns "A year" and "A month": by monthly card sales for a store with several sales levels, or by cost line (card fees, software, together) when there is more than one saving.
+   - One source line (`.save-src`). No caveat boxes.
+   - **Numbers add up on the page.** Use the exact dollar figures from the working (no rounding), so parts sum to the total, a year is twelve months and three years is the year times three. "About" goes only on percentages and "about half". The hero tile and the home-page card show the same yearly figure in the same words ("saved a year …").
 8. Timeline (`.tl`): undated steps ("Step 1", or "Week 1" when pacing matters) with `.when`; `.done` on the last one.
 9. Call to action (`.cta-box`): "What would you save?", the statement button (mailto with a prefilled subject naming the case study), and the two contact panels.
 10. Footer, with one line on where the photos came from.
 
 ## Numbers and money
 
-- **No fee rates on any page.** No percentages of sales, no per-sale cents, no processor markups, no vendor prices. Show dollars saved, labelled with the condition they depend on ("at $100,000 a month in card sales"), with "about" in front of rounded numbers.
+- **No fee rates on any page.** No percentages of sales, no per-sale cents, no processor markups, no vendor prices. Show dollars saved a year, labelled with the condition they depend on ("at $100,000 a month in card sales"). Use exact figures so they add up on the page.
 - Percent-lower lines ("About 15% lower card fees") are fine; rates are not.
 - Never present an estimate as money already saved.
 
