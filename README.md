@@ -1,12 +1,22 @@
 # hillsidepay.com
 
-One-page company site for Hillside Payments LLC. Plain HTML and CSS — no build step, no dependencies.
+Company site for Hillside Pay (Hillside Payments LLC), with case studies. Plain HTML and CSS: no build step, no dependencies.
 
 ```
-index.html      the page
-styles.css      all styling
-fonts/          Archivo variable font (self-hosted, SIL Open Font License)
+index.html                              the home page
+case-studies/hollis-farmers-market/     case study, with its images in img/
+case-studies/178-lumber/                case study, with its images in img/
+styles.css                              the one shared stylesheet (design tokens at the top)
+design/DESIGN.md                        the design system: colours, type, wordmark, components, page pattern, tone
+design/tools/                           how the wordmark and font subset were made
+assets/brand/                           wordmark SVGs and the social image
+fonts/                                  Overpass variable font (self-hosted, SIL Open Font License)
+favicon.svg, favicon.ico, apple-touch-icon.png
 ```
+
+## Adding a case study
+
+Read `design/DESIGN.md`, copy one of the folders in `case-studies/`, swap the text and images, and add a card for it in the "Case studies" section of `index.html`. Case studies show dollars saved, never fee rates.
 
 ## Editing
 
