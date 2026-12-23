@@ -130,13 +130,22 @@
     <h2 style="font-size:clamp(1.5rem,4vw,2.1rem);margin-top:10px">Thousands of items, found in a few keystrokes.</h2>
   </div></div>
   <div class="wrap" style="margin-bottom:12px">
-    <!-- POS PHOTO SLOT: replace this whole <figure> with a real photo of the new counter POS at 178 Lumber
-         (no customer data on screen, no customer or staff faces). Example:
-         <figure class="ph rv" style="aspect-ratio:16/9"><img src="/case-studies/178-lumber/img/counter-pos.webp" width="1600" height="900" loading="lazy" alt="..."><figcaption>...</figcaption></figure> -->
-    <figure class="ph photo-slot rv">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
-      <figcaption><strong>Counter photos coming soon</strong>The new touchscreen POS at the 178 Lumber counter.</figcaption>
-    </figure>
+    <!-- POS PHOTO SLOT: for now these are two official Clover Station Duo product photos from clover.com
+         (Faraz approved this one exception to the no-vendor rule; the name may appear only in these captions and alt text).
+         When real photos from the 178 counter arrive (no customer data on screen, no customer or staff faces):
+         save them as WebP in /case-studies/178-lumber/img/ (large plus -sm), swap the src, srcset, width, height and alt
+         on each <img> below, change each figcaption to describe the store photo, drop "Product photo" and the vendor name,
+         and delete the clover-station-duo-*.webp files. Keep the .action grid: .wide spans 4 columns, .w3 spans 2. -->
+    <div class="action" style="margin-top:0">
+      <figure class="ph wide rv" style="background:#fff">
+        <img src="/case-studies/178-lumber/img/clover-station-duo-product-sm.webp" srcset="/case-studies/178-lumber/img/clover-station-duo-product-sm.webp 800w, /case-studies/178-lumber/img/clover-station-duo-product.webp 1600w" sizes="(min-width: 760px) 720px, 100vw" width="1600" height="1067" loading="lazy" alt="Product photo of the Clover Station Duo: a merchant touchscreen on a cash drawer, a receipt printer, and a small customer-facing screen with a card reader." style="object-fit:contain">
+        <figcaption>Clover Station Duo, the touchscreen now at the 178 counter. Product photo; photos from the store are coming.</figcaption>
+      </figure>
+      <figure class="ph w3 rv">
+        <img src="/case-studies/178-lumber/img/clover-station-duo-counter-sm.webp" srcset="/case-studies/178-lumber/img/clover-station-duo-counter-sm.webp 600w, /case-studies/178-lumber/img/clover-station-duo-counter.webp 1200w" sizes="(min-width: 760px) 360px, 100vw" width="1200" height="1500" loading="lazy" alt="Product photo of a Clover Station Duo in use at a shop counter: a customer signs on the customer-facing screen.">
+        <figcaption>Clover Station Duo product photo: the customer screen at checkout.</figcaption>
+      </figure>
+    </div>
   </div>
   <div class="strip" tabindex="0" aria-label="Aisle photos from 178 Lumber Supply">
     <figure class="ph"><img src="/case-studies/178-lumber/img/aisle-tools-sm.webp" srcset="/case-studies/178-lumber/img/aisle-tools-sm.webp 450w, /case-studies/178-lumber/img/aisle-tools.webp 750w" sizes="(min-width: 760px) 224px, 62vw" width="750" height="1000" loading="lazy" alt="An aisle of hand tools and hardware on hooks, floor to ceiling."></figure>
@@ -312,7 +321,7 @@
     </div>
     <div class="footer-legal">
       <p>© 2026 Hillside Payments LLC. Queens, New York.</p>
-      <p>Store photos from 178 Lumber Supply.</p>
+      <p>Store photos from 178 Lumber Supply. The two counter photos are manufacturer product photos until store photos arrive.</p>
     </div>
   </div>
 </footer>

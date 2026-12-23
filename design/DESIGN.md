@@ -79,6 +79,7 @@ Contrast checked: white on green 6.9:1, ink on paper 14.1:1, green on paper 6.3:
   - Never make a whole section look like a credit card.
 - **Photos:** `.ph`, 20 px radius, `object-fit: cover`, caption as a dark pill bottom-left (`figcaption`). WebP, a large and a `-sm` size, `srcset` and `sizes`, `loading="lazy"` below the hero, metadata stripped.
 - **Photo rules:** real photos only, no stock and no AI images. No close, recognizable customer faces: crop, or blur softly. Staff seen from behind are fine. No readable receipts, invoices, customer names or account screens. If a photo is missing, use `.photo-slot` with an HTML comment saying what goes there.
+- **Product photos:** a manufacturer's official product photo (never stock, AI or reseller images) may stand in only when the store's own photo of that equipment is missing and Faraz has approved it for that slot. Its caption must say "Product photo" and that store photos are coming, the product name may appear only in that caption and alt text, and it is replaced as soon as real store photos arrive.
 
 ## The case-study page pattern
 
