@@ -176,6 +176,8 @@ p:last-child { margin-bottom: 0; }
 .footer-grid a { color: var(--white); }
 .footer-legal { border-top: 1px solid var(--on-green-line); padding-top: var(--s4); display: grid; gap: var(--s2); }
 .disclosure { color: var(--mint); font-size: 0.85rem; max-width: 70ch; }
+.credit { text-align: center; }
+.credit a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 @media (min-width: 760px) { .footer-grid { grid-template-columns: auto 1fr; align-items: start; column-gap: var(--s8); } .footer-legal { grid-column: 1 / -1; } }
 
 /* ---------- 5. Buttons ---------- */
